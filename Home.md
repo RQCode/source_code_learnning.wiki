@@ -1,7 +1,6 @@
 Welcome to the source_code_learnning wiki!
 ## 使用aspectj实现sentinelResource 资源注解
-代码如下：
-/*
+`/*
  * Copyright 1999-2018 Alibaba Group Holding Ltd.
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
@@ -79,4 +78,5 @@ public class SentinelResourceAspect extends AbstractSentinelAspectSupport {
             }
         }
     }
-}
+}`
+
